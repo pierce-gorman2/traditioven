@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traditio Ventures</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0b0d10;
+      --fg: #f5f2ea;
+      --muted: #9a9a94;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: 'Georgia', 'Times New Roman', serif;
+      text-align: center;
+      padding: 24px;
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .logo {
+      width: auto;
+      height: 160px;
+      max-width: 100%;
+      filter: invert(1);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 6vw, 3.5rem);
+      letter-spacing: 0.03em;
+      font-weight: 400;
+    }
+
+    p {
+      margin: 0;
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="content">
+    <img class="logo" src="logo.png" alt="Traditio Ventures logo">
+    <h1>Traditio Ventures</h1>
+    <p>Coming Soon</p>
+  </div>
+</body>
+</html>
